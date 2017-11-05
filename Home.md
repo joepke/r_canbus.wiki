@@ -6,9 +6,10 @@ Comparison of methods to determine travelled distance:
 
 In some circumstances, methods yield similar results. In other cases, results differ greatly (differences > 200 m).
 Possible causes: 
-- average speed between signals not accurate/representative
-- measurements missing
+- average speed used in calculation not representative for the interval (speed measurement is missing ?)
 - gps position inaccurate
+
+Need to investigate the timing of position updates
 
 ## Braking events
 
